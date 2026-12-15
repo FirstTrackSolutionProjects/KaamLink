@@ -1,6 +1,11 @@
 import { useState, useEffect } from "react";
 import { Users, CalendarCheck, IndianRupee, MessageSquare, UserPlus } from "lucide-react";
+import { Link } from "react-router-dom";
 
+// somewhere in your dashboard UI:
+<Link to="/dashboard/admin/verifications" className="btn-primary">
+  Review Professional Applications
+</Link>
 const BACKEND_URL = import.meta.env.VITE_APP_BACKEND_URL;
 
 export default function AdminDashboard({ token }) {
@@ -40,6 +45,9 @@ export default function AdminDashboard({ token }) {
           <div className="h-12 w-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center"><Users size={24} /></div>
           <div><p className="text-xs text-muted font-bold uppercase tracking-wider">Professionals</p><h3 className="text-2xl font-extrabold">12</h3></div>
         </div>
+        <Link to="/dashboard/admin/verifications" className="btn-primary">
+  Review Professional Applications
+</Link>
       </div>
 
       <div className="grid lg:grid-cols-3 gap-6">
