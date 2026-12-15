@@ -19,6 +19,8 @@ import Privacy from "./pages/Privacy";
 import RefundCancellation from "./pages/Refund";
 import DataSecurity from "./pages/DataSecurity";
 import BookService from "./pages/BookService";
+import Careers from "./pages/Careers";
+import AdminVerifications from "./pages/AdminVerifications";
 export default function App() {
   return (
     <Routes>
@@ -43,7 +45,9 @@ export default function App() {
           <Route path="book/:id" element={<BookService />} />
           <Route path="data" element={<DataSecurity />} />
 <Route path="dashboard" element={<Dashboard />}/>
-
+<Route path="careers" element={<Careers />} />
+ <Route path= "admin-verifications" element={<AdminVerifications />}/>    
+     
       </Route>
     
     </Routes>

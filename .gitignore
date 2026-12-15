@@ -1,3 +1,8 @@
+
+
+
+
+
 # Logs
 logs
 *.log
@@ -11,11 +16,9 @@ node_modules
 dist
 dist-ssr
 *.local
-
+ 
 # Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+.vsco
 .DS_Store
 *.suo
 *.ntvs*

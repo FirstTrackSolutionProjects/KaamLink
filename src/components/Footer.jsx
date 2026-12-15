@@ -13,7 +13,7 @@ const SERVICE_LINKS = [
 
 const COMPANY_LINKS = [
   { label: "About Us", to: "/about" },
-  { label: "Careers", to: "/contact" },
+  { label: "Careers", to: "/careers" },
   { label: "Partner with us", to: "/contact" },
   { label: "Blog", to: "/blog" },
    
